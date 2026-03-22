@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Pixel Operator";
+  src: url("./pixel_operator/PixelOperator.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Pixel Operator HB8";
+  src: url("./pixel_operator/PixelOperatorHB8.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@import "tailwindcss";
